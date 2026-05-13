@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Hide Discord UI",
+  "version": "1.0.0",
+  "description": "Toggle Discord's server bar, top bar, channels, search, message bar, and unread banner from an in-page menu. Per-channel settings.",
+  "homepage_url": "https://github.com/rtunazzz/hide-discord-ui",
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.discord.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "permissions": ["storage"]
+}
